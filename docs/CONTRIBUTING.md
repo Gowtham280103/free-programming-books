@@ -360,3 +360,13 @@ If you run the RTL/LTR Markdown Linter (on `*-ar.md`, `*-he.md`, `*-fa.md`, `*-u
 * [أساسيات C#&lrm;](URL)
 </div>
 ```
+## Getting Started Packs
+
+### Python Beginner Pack
+- [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/)
+- [Python for Everybody](https://www.py4e.com/)
+- [Think Python](https://greenteapress.com/wp/think-python-2e/)
+
+### Web Development Starter Pack
+- [MDN Web Docs - HTML/CSS/JS](https://developer.mozilla.org/)
+- [freeCodeCamp - Responsive Web Design](https://www.freecodecamp.org/learn/)
